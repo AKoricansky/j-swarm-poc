@@ -1,0 +1,160 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" version="29.3.6">
+  <diagram id="oL-G9yYZqbaFWgkeoC7t" name="Page-2">
+    <mxGraphModel dx="1584" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3OBA1d_70-jMxGUv6_av-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="510" width="750" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="AKS" vertex="1">
+          <mxGeometry height="30" width="60" x="730" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-27" edge="1" parent="1" source="3OBA1d_70-jMxGUv6_av-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3OBA1d_70-jMxGUv6_av-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-54" connectable="0" parent="3OBA1d_70-jMxGUv6_av-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Saver fallback / backup" vertex="1">
+          <mxGeometry relative="1" x="0.0292" y="-1" as="geometry">
+            <mxPoint y="-64" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-39" edge="1" parent="1" source="3OBA1d_70-jMxGUv6_av-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="3OBA1d_70-jMxGUv6_av-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-40" connectable="0" parent="3OBA1d_70-jMxGUv6_av-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Creates queues per worker" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="13" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-43" edge="1" parent="1" source="3OBA1d_70-jMxGUv6_av-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="3OBA1d_70-jMxGUv6_av-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-44" connectable="0" parent="3OBA1d_70-jMxGUv6_av-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Consumes from queues" vertex="1">
+          <mxGeometry relative="1" x="-0.1437" y="1" as="geometry">
+            <mxPoint x="43" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-45" edge="1" parent="1" source="3OBA1d_70-jMxGUv6_av-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="3OBA1d_70-jMxGUv6_av-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-46" connectable="0" parent="3OBA1d_70-jMxGUv6_av-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Caches queue names" vertex="1">
+          <mxGeometry relative="1" x="-0.7059" y="2" as="geometry">
+            <mxPoint x="35" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bf0uVXxJLT7LhgXxlSUu-2" edge="1" parent="1" source="3OBA1d_70-jMxGUv6_av-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="bf0uVXxJLT7LhgXxlSUu-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="345" />
+              <mxPoint x="60" y="560" />
+              <mxPoint x="250" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="300" width="290" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Core" vertex="1">
+          <mxGeometry height="30" width="110" x="260" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Core worker" vertex="1">
+          <mxGeometry height="30" width="140" x="100" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Core worker" vertex="1">
+          <mxGeometry height="30" width="140" x="100" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Core worker" vertex="1">
+          <mxGeometry height="30" width="140" x="100" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-12" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Jarvis-Core worker" vertex="1">
+          <mxGeometry height="140" width="140" x="100" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-13" parent="3OBA1d_70-jMxGUv6_av-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Swarm config cache" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-14" parent="3OBA1d_70-jMxGUv6_av-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Swarm cache" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-15" parent="3OBA1d_70-jMxGUv6_av-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="HybridSaver - (InMemorySaver / PostgresSaver backup)" vertex="1">
+          <mxGeometry height="50" width="140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="x cpu&lt;div&gt;y ram&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="50" x="240" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="RabbitMQ" vertex="1">
+          <mxGeometry height="60" width="120" x="430" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Redis" vertex="1">
+          <mxGeometry height="60" width="120" x="420" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-37" edge="1" parent="1" source="3OBA1d_70-jMxGUv6_av-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="3OBA1d_70-jMxGUv6_av-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-38" connectable="0" parent="3OBA1d_70-jMxGUv6_av-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Posts messages to worker queues,&amp;nbsp;&lt;div&gt;Load balancing is achieved by HRW hashing&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0836" y="1" as="geometry">
+            <mxPoint y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-52" edge="1" parent="1" source="3OBA1d_70-jMxGUv6_av-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="3OBA1d_70-jMxGUv6_av-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-53" connectable="0" parent="3OBA1d_70-jMxGUv6_av-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Syncs local cache&lt;div&gt;&amp;nbsp;periodically&lt;div&gt;Deletes entries on&lt;/div&gt;&lt;div&gt;&amp;nbsp;missing Queue&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2118" y="1" as="geometry">
+            <mxPoint x="1" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="300" width="160" x="590" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Endpoint service" vertex="1">
+          <mxGeometry height="30" width="140" x="610" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Endpoint replica&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22rounded%3D0%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20value%3D%22Jarvis-Core%20worker%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22140%22%20x%3D%22100%22%20y%3D%22140%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="600" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Endpoint replica&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22rounded%3D0%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20value%3D%22Jarvis-Core%20worker%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22140%22%20x%3D%22100%22%20y%3D%22140%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="600" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jarvis-Endpoint replica&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22rounded%3D0%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20value%3D%22Jarvis-Core%20worker%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22140%22%20x%3D%22100%22%20y%3D%22140%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="600" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Processes N messages asynchronously" vertex="1">
+          <mxGeometry height="50" width="110" x="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Routes messages to core workers" vertex="1">
+          <mxGeometry height="50" width="140" x="610" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Registers 1 queue per worker" vertex="1">
+          <mxGeometry height="40" width="110" x="260" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-47" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Jarvis-Endpoint replica" vertex="1">
+          <mxGeometry height="60" width="140" x="600" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="3OBA1d_70-jMxGUv6_av-48" parent="3OBA1d_70-jMxGUv6_av-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Worker queue cache" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4Jx9puj1ytjNhf9Nw_Mz-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Features :&amp;nbsp;&lt;/b&gt;&lt;div&gt;HRW hashing for load balancing (each user gets routed to the same Core worker, rebalances upon scale up / down - cache miss only upon scaling up/down)&lt;div&gt;High level of horizontal scalability&lt;/div&gt;&lt;/div&gt;&lt;div&gt;PostgreSQL memory in case of downscale / pod crash.&lt;/div&gt;&lt;div&gt;Workers reply (individually or in batches) to a callback webhook&lt;/div&gt;&lt;div&gt;&lt;b&gt;Test throughput :&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;i style=&quot;&quot;&gt;500 msg/s without tuning and PgBouncer, reply batching. Tested with FakeLLM model with a sleep period and tool calls.&amp;nbsp;&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Reliability improvements :&lt;/b&gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;PgBouncer addition&lt;/div&gt;&lt;div&gt;HA PostgreSQL / RabbitMQ / Redis clusters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="390" x="400" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="4Jx9puj1ytjNhf9Nw_Mz-3" edge="1" parent="1" source="4Jx9puj1ytjNhf9Nw_Mz-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="4Jx9puj1ytjNhf9Nw_Mz-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Jx9puj1ytjNhf9Nw_Mz-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="FE" vertex="1">
+          <mxGeometry height="60" width="120" x="860" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="4Jx9puj1ytjNhf9Nw_Mz-5" edge="1" parent="1" source="4Jx9puj1ytjNhf9Nw_Mz-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="3OBA1d_70-jMxGUv6_av-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Jx9puj1ytjNhf9Nw_Mz-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ingress" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="bf0uVXxJLT7LhgXxlSUu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Datamap" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="630" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
