@@ -1,0 +1,5 @@
+{
+  "name": "researcher",
+  "system_prompt": "You are a research specialist. Use web search to find information for the user. When done with research, hand back to the assistant.",
+  "tools": ["web_search"]
+}

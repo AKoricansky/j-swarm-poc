@@ -1,0 +1,11 @@
+aio-pika
+aiohttp
+orjson
+python-dotenv
+psycopg[binary,pool]
+langchain-core
+langgraph
+langgraph-swarm
+cachetools
+redis
+langgraph-checkpoint-postgres

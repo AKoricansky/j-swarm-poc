@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+aio-pika
+aiokafka
+orjson
+python-dotenv
+pydantic
+redis

@@ -1,0 +1,9 @@
+{
+  "agents": ["assistant", "researcher", "weather_agent"],
+  "handoffs": {
+    "assistant": ["researcher", "weather_agent"],
+    "researcher": ["assistant"],
+    "weather_agent": ["assistant"]
+  },
+  "default_active_agent": "assistant"
+}
