@@ -83,8 +83,7 @@ services:
       RABBITMQ_URL: amqp://user:password@rabbitmq:5672/
       POSTGRES_URL: postgresql://swarm:swarm@postgres:5432/swarm_db
       REDIS_URL: redis://redis:6379
-      CALLBACK_URL: http://host.docker.internal:9999/webhook
-      GOOGLE_APPLICATION_CREDENTIALS: /app/credentials.json                               
+      CALLBACK_URL: http://host.docker.internal:9999/webhook                           
     depends_on:                                                                             
       rabbitmq:                                                                             
         condition: service_healthy                                                          
